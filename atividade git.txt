@@ -1,0 +1,12 @@
+Criar um repositório ok
+Adicionar arquivos alterados na área de stage ok
+Realizar o commit ok
+Criar a primeira versão do projeto ok
+Subir para o repositório remoto ok
+Realizar nova alteração nos arquivos
+Adicionar para área de stage
+Realizar o comit 
+Criar a segunda versão do projeto
+Subir para o repositório remoto
+Restaurar o projeto para versão inicial
+
